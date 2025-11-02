@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Farmacia ELIVAM — Tu salud, nuestra prioridad</title>
+    <meta
+      name="description"
+      content="Farmacia ELIVAM: atención profesional, envíos a domicilio, promociones y consultas por WhatsApp."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav">
+        <a href="#hero" class="brand">
+          <img src="logo-elivam.png" alt="Farmacia ELIVAM" class="brand-logo" />
+        </a>
+        <button class="nav-toggle" aria-label="Abrir menú" id="navToggle">
+          ☰
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#hero" class="nav-link">Inicio</a>
+          <a href="#servicios" class="nav-link">Servicios</a>
+          <a href="#destacados" class="nav-link">Productos</a>
+          <a href="#promociones" class="nav-link">Promociones</a>
+          <a href="#obras" class="nav-link">Obras Sociales</a>
+          <a href="#galeria" class="nav-link">Galería</a>
+          <a class="btn btn-primary" id="wa-menu" target="_blank" rel="noopener"
+            >WhatsApp</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero container section reveal" id="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1>Tu salud, nuestra prioridad</h1>
+        <p>
+          Atención personalizada, envíos a domicilio y asesoramiento
+          profesional. Consultá stock y precios por WhatsApp.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" id="wa-hero" target="_blank" rel="noopener">
+            Consultar por WhatsApp
+          </a>
+          <a class="btn btn-outline" href="#servicios">Ver servicios</a>
+        </div>
+        <ul class="badges">
+          <li>Envíos en el día</li>
+          <li>Cobertura de obras sociales</li>
+          <li>Perfumería & dermocosmética</li>
+          <li>Atención personalizada</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="container section reveal" id="servicios">
+      <h2>Servicios</h2>
+      <p class="lead">Todo lo que necesitás, en un solo lugar.</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Recetas digitales</h3>
+          <p>
+            Verificamos requisitos y preparamos tu pedido para retirar sin
+            demoras.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Obras sociales</h3>
+          <p>
+            Atención con múltiples coberturas. Consultá requisitos por WhatsApp.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Perfumería</h3>
+          <p>
+            Fragancias nacionales e importadas. Asesoramiento para regalar o
+            regalarte.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Dermocosmética</h3>
+          <p>
+            Marcas líderes para el cuidado de tu piel. Recomendaciones
+            personalizadas.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Envíos</h3>
+          <p>
+            Delivery en la zona. Consultá disponibilidad y costo por WhatsApp.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Asesoramiento</h3>
+          <p>
+            Atención profesional para un uso seguro y responsable de tus
+            medicamentos.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Productos destacados (MULTI-ITEM 3/2/1) -->
+    <section class="container section reveal" id="destacados">
+      <h2>Productos destacados</h2>
+      <p class="lead">
+        Elegimos algunos favoritos. Tocá “Pedir por WhatsApp” y te prellenamos
+        el mensaje.
+      </p>
+
+      <div class="carousel" data-autoplay="true" id="carousel-products">
+        <div class="carousel-track">
+          <!-- AGREGO TODAS TUS FOTOS (cambiá los src si tus nombres exactos difieren) -->
+          <div class="card product">
+            <img src="AZZARO MOST WANTED.jpg" alt="Azzaro Most Wanted" />
+            <h3>Azzaro Most Wanted</h3>
+            <p class="price">$00.000</p>
+            <a
+              class="btn btn-primary product-btn"
+              data-product="Azzaro Most Wanted"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <div class="card product">
+            <img src="AZZARO WANTED.jpg" alt="Azzaro Wanted" />
+            <h3>Azzaro Wanted</h3>
+            <p class="price">$00.000</p>
+            <a class="btn btn-primary product-btn" data-product="Azzaro Wanted"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <div class="card product">
+            <img src="9 PM AFNAN BLACK.jpg" alt="9 PM Afnan Black" />
+            <h3>9 PM Afnan Black</h3>
+            <p class="price">$00.000</p>
+            <a
+              class="btn btn-primary product-btn"
+              data-product="9 PM Afnan Black"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <div class="card product">
+            <img src="NITRO RED.jpg" alt="Nitro Red" />
+            <h3>Nitro Red</h3>
+            <p class="price">$00.000</p>
+            <a class="btn btn-primary product-btn" data-product="Nitro Red"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <div class="card product">
+            <img src="YARA LATAFFA TROPICAL.jpg" alt="Yara Lattafa Tropical" />
+            <h3>Yara Lattafa Tropical</h3>
+            <p class="price">$00.000</p>
+            <a
+              class="btn btn-primary product-btn"
+              data-product="Yara Lattafa Tropical"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <div class="card product">
+            <img src="YARA LATAFFA VAINILLA.jpg" alt="Yara Lattafa Vainilla" />
+            <h3>Yara Lattafa Vainilla</h3>
+            <p class="price">$00.000</p>
+            <a
+              class="btn btn-primary product-btn"
+              data-product="Yara Lattafa Vainilla"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <div class="card product">
+            <img src="ODYSSEY CANDEE.jpg" alt="Odyssey Candee" />
+            <h3>Odyssey Candee</h3>
+            <p class="price">$00.000</p>
+            <a class="btn btn-primary product-btn" data-product="Odyssey Candee"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <div class="card product">
+            <img src="KHAMRAH DUKHAN.jpg" alt="Khamrah Dukhan" />
+            <h3>Khamrah Dukhan</h3>
+            <p class="price">$00.000</p>
+            <a class="btn btn-primary product-btn" data-product="Khamrah Dukhan"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <!-- Si tenés más, duplicá el bloque .card product -->
+        </div>
+        <button class="carousel-btn prev" aria-label="Producto anterior">
+          ❮
+        </button>
+        <button class="carousel-btn next" aria-label="Producto siguiente">
+          ❯
+        </button>
+        <div class="carousel-dots"></div>
+      </div>
+    </section>
+
+    <!-- Promociones (1 por vista, como estaba) -->
+    <section class="container section reveal" id="promociones">
+      <h2>Promociones</h2>
+      <p class="lead">Aprovechá estas ofertas por tiempo limitado.</p>
+
+      <div class="carousel" data-autoplay="true" id="carousel-promos">
+        <div class="carousel-track">
+          <div class="card promo">
+            <img
+              src="sindol.webp"
+              alt="Sindol 400mg x10"
+            />
+            <h3>Sindol 400mg x 10</h3>
+            <p>
+              <span class="before">$7.200</span> <span class="now">$5.990</span>
+            </p>
+            <a
+              class="btn btn-primary product-btn"
+              data-product="Actron 600 mg x10"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <div class="card promo">
+            <img
+              src="sindol 600.webp"
+              alt="Sindol 400mg x10"
+            />
+            <h3>Sindol 600mg x 10</h3>
+            <p>
+              <span class="before">$7.200</span> <span class="now">$5.990</span>
+            </p>
+            <a
+              class="btn btn-primary product-btn"
+              data-product="Actron 600 mg x10"
+              >Pedir por WhatsApp</a
+            >
+          </div>
+          <div class="card promo">
+            <img
+              src="fabogesic.png"
+              alt="Fabogesic B12 x15"
+            />
+            <h3>Fabogesic B12 x 15</h3>
+            <p>
+              <span class="before">$7.200</span> <span class="now">$5.990</span>
+            </p>
+            <a
+              class="btn btn-primary product-btn"
+              data-product="Fabogesic B12 x 15""
+              >Pedir por WhatsApp</a
+            >
+          </div>
+        </div>
+        <button class="carousel-btn prev" aria-label="Promo anterior">❮</button>
+        <button class="carousel-btn next" aria-label="Promo siguiente">
+          ❯
+        </button>
+        <div class="carousel-dots"></div>
+      </div>
+    </section>
+
+    <!-- Obras sociales -->
+    <section class="container section reveal" id="obras">
+      <h2>Obras sociales que aceptamos</h2>
+      <p class="lead">Consultá cobertura y requisitos por WhatsApp.</p>
+
+      <div class="logos-grid">
+        <div class="logo-card">
+          <img
+            src="pami.png"
+            alt="PAMI"
+          />
+        </div>
+        <div class="logo-card">
+          <img
+            src="hospital austral.png"
+            alt="Hospital Austral"
+          />
+        </div>
+        <div class="logo-card">
+          <img
+            src="ioma.png"
+            alt="IOMA"
+          />
+        </div>
+        <div class="logo-card">
+          <img
+            src="swiss medical.png"
+            alt="Swiss Medical"
+          />
+        </div>
+        <div class="logo-card">
+          <img
+            src="avalian.png"
+            alt="Avalian"
+          />
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="container section reveal" id="galeria">
+      <h2>Galería</h2>
+      <p class="lead">Un vistazo a nuestra farmacia.</p>
+      <div class="gallery-grid">
+        <img
+          src="farmacia1.webp"
+          alt="Farmacia 2"
+        />
+        <img
+          src="farmacia2.webp"
+          alt="Farmacia 2"
+        />
+        <img
+          src="farmacia3.webp"
+          alt="Farmacia 3"
+        />
+        <img
+          src="farmacia4.webp"
+          alt="Farmacia 4"
+        />
+        <img
+          src="farmacia5.webp"
+          alt="Farmacia 5"
+        />
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="container section reveal" id="contacto">
+      <h2>Contacto</h2>
+      <p class="lead">Escribinos por WhatsApp, respondemos rápido.</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>WhatsApp</h3>
+          <p>Consultas, pedidos y cobertura de obras sociales.</p>
+          <a
+            class="btn btn-primary"
+            id="wa-contacto"
+            target="_blank"
+            rel="noopener"
+            >Abrir WhatsApp</a
+          >
+          <div class="hours">
+            <h4>Horarios</h4>
+            <ul>
+              <li>Lunes a Sabados: 9:00–14:00 / 15:30–20:30</li>
+              <li>Domingos: cerrado</li>
+            </ul>
+          </div>
+        </div>
+        <iframe
+          class="map"
+          loading="lazy"
+          allowfullscreen
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.6717012695754!2d-58.675845699999996!3d-34.5618668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcbc475bf2febf%3A0x1928138c8351c315!2sFarmacia%20ELIVAM!5e0!3m2!1ses-419!2sar!4v1762104560426!5m2!1ses-419!2sar"
+        >
+        </iframe>
+      </div>
+      <section id="reviews" class="container section reveal">
+        <h2>Opiniones de nuestros clientes</h2>
+        <p>Reseñas verificadas en Google ⭐</p>
+
+        <div class="elfsight-app-2732190a-8255-4e16-893a-183704351686"></div>
+      </section>
+
+      <script src="https://elfsightcdn.com/platform.js" async></script>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-row">
+        <div>
+          © <span id="year"></span> Farmacia ELIVAM — Todos los derechos
+          reservados.
+        </div>
+        <div class="footer-links">
+          <a href="#servicios">Servicios</a>
+          <a href="#obras">Obras Sociales</a>
+          <a href="#galeria">Galería</a>
+          <a id="wa-footer" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botón flotante WhatsApp -->
+    <a
+      class="wa-float"
+      id="wa-float"
+      target="_blank"
+      rel="noopener"
+      aria-label="Contactar por WhatsApp"
+      >💬</a
+    >
+
+    <script src="app.js"></script>
+  </body>
+</html>
